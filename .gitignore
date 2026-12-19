@@ -4,35 +4,20 @@
 *.user
 *.userosscache
 *.sln.docstates
-*.VC.db
-*.VC.VC.opendb
+*.slnLaunch.user
 
-# .NET build output
-**/bin/
-**/obj/
-[Bb]uild/
-[Dd]ebug/
-[Rr]elease/
-x64/
-x86/
+# Build
+[Bb]in/
+[Oo]bj/
 
-# IDE and temporary files
-.idea/
-.vscode/
-*.cache
-*.tmp
+# Node.js
+node_modules/
+dist/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
 *.log
-
-# OS
-.DS_Store
-Thumbs.db
-
-
-# React / Vite
-**/ClientApp/node_modules/
-**/ClientApp/dist/
-
-# ASP.NET generated output
-**/bin/
-**/obj/
-.vs/

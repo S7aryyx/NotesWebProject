@@ -4,6 +4,36 @@ CREATE SCHEMA IF NOT EXISTS "auth";
 CREATE SCHEMA IF NOT EXISTS "content";
 CREATE SCHEMA IF NOT EXISTS "billing";
 
+<<<<<<< HEAD
+=======
+DO $migration$
+BEGIN
+    IF EXISTS (SELECT 1 FROM information_schema.schemata WHERE schema_name = 'Ilgam') THEN
+        IF to_regclass('"Ilgam"."Users"') IS NOT NULL
+           AND to_regclass('"auth"."Users"') IS NULL THEN
+            ALTER TABLE "Ilgam"."Users" SET SCHEMA "auth";
+        END IF;
+        IF to_regclass('"Ilgam"."Folders"') IS NOT NULL
+           AND to_regclass('"content"."Folders"') IS NULL THEN
+            ALTER TABLE "Ilgam"."Folders" SET SCHEMA "content";
+        END IF;
+        IF to_regclass('"Ilgam"."Notes"') IS NOT NULL
+           AND to_regclass('"content"."Notes"') IS NULL THEN
+            ALTER TABLE "Ilgam"."Notes" SET SCHEMA "content";
+        END IF;
+        IF to_regclass('"Ilgam"."UserAccess"') IS NOT NULL
+           AND to_regclass('"billing"."UserAccess"') IS NULL THEN
+            ALTER TABLE "Ilgam"."UserAccess" SET SCHEMA "billing";
+        END IF;
+        IF to_regclass('"Ilgam"."PaymentTransactions"') IS NOT NULL
+           AND to_regclass('"billing"."PaymentTransactions"') IS NULL THEN
+            ALTER TABLE "Ilgam"."PaymentTransactions" SET SCHEMA "billing";
+        END IF;
+    END IF;
+END
+$migration$;
+
+>>>>>>> origin/master
 CREATE TABLE IF NOT EXISTS "auth"."Users"
 (
     id UUID PRIMARY KEY,
