@@ -105,11 +105,23 @@ app.UseForwardedHeaders();
 app.UseCors("AllowAll");
 app.UseHttpsRedirection();
 
+app.UseDefaultFiles();
 app.UseStaticFiles();
 
 app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
+
+// React SPA routes. Legacy .html URLs are kept as aliases for existing links
+// (including YooKassa ReturnUrl values configured in User Secrets).
+app.MapGet("/login.html", () => Results.Redirect("/login"));
+app.MapGet("/register.html", () => Results.Redirect("/register"));
+app.MapGet("/payment.html", (HttpContext context) =>
+{
+    var query = context.Request.QueryString;
+    return Results.Redirect("/payment" + query);
+});
+app.MapFallbackToFile("index.html");
 
 app.Run();

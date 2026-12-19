@@ -4,6 +4,8 @@ CREATE SCHEMA IF NOT EXISTS "auth";
 CREATE SCHEMA IF NOT EXISTS "content";
 CREATE SCHEMA IF NOT EXISTS "billing";
 
+<<<<<<< HEAD
+=======
 DO $migration$
 BEGIN
     IF EXISTS (SELECT 1 FROM information_schema.schemata WHERE schema_name = 'Ilgam') THEN
@@ -31,6 +33,7 @@ BEGIN
 END
 $migration$;
 
+>>>>>>> origin/master
 CREATE TABLE IF NOT EXISTS "auth"."Users"
 (
     id UUID PRIMARY KEY,
