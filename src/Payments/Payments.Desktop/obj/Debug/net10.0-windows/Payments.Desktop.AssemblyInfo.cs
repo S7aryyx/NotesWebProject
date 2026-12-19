@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Payments.Desktop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+776d56ee0b68dd3f3717a7bf2f20595a7e545820")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43f0e051e55e937edf4d527815c8864edc3b2dc8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Payments.Desktop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Payments.Desktop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -593,6 +593,42 @@
         }
       }
     },
+    "/login.html": {
+      "get": {
+        "tags": [
+          "Notes.Api"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/register.html": {
+      "get": {
+        "tags": [
+          "Notes.Api"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/payment.html": {
+      "get": {
+        "tags": [
+          "Notes.Api"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/auth": {
       "get": {
         "tags": [
